@@ -1,35 +1,37 @@
-# Hi, I'm Yoga Putra Pratama
+# Halo, gue Yoga Putra Pratama
 
-Backend developer from Malang, Indonesia. I build Python and Django services, the APIs and data
-pipelines behind them, and the web apps that sit on top.
+Software Developer dari Malang, Indonesia. Hobinya nulis kode, ngebenerin bug, dan nenangin server
+yang lagi ngambek.
 
-**Portfolio:** <https://denzueee.github.io>
+**Portofolio:** <https://denzueee.github.io>
 
-## What I work on
+## Lagi ngerjain apa
 
-- **TESSERACT**, a desk for US macro releases: estimates, locked forecasts and scored results.
+- **TESSERACT**, meja kerja buat rilis data makro AS: tebakan, kunci sebelum rilis, lalu dinilai.
   <https://tesseract.centarisone.com>
-- **Ultima, Bandwidth on Demand**, a module of Lintasarta's customer portal.
-  <https://ultima.lintasarta.co.id>
-- **Building automation over Modbus TCP/IP**, an R&D project that connects a tenant CRM to an
-  office building's automation system, built with Django.
+- **Ultima**, portal pelanggan Lintasarta: service Bandwidth on Demand, web app Angular, dan uji
+  keamanan. <https://ultima.lintasarta.co.id>
+- **Otomasi gedung lewat Modbus TCP/IP**, proyek R&D buat nyambungin CRM tenant ke building
+  automation sebuah gedung perkantoran, dibangun pakai Django.
+- **Infra dan kontribusi di VOC dan Centarisone** (repo private): Terraform, Cloudflare, CI/CD, SSO,
+  design system, dan dokumentasi. Detailnya ada di portofolio.
 - **[modbus-middleware-holding-register](https://github.com/denzueee/modbus-middleware-holding-register)**,
-  Modbus holding registers behind two HTTP endpoints.
+  holding register Modbus lewat dua endpoint HTTP.
 
-## Stack
+## Tech stack
 
-| Area | What I use |
+| Area | Yang gue pakai |
 | --- | --- |
-| Languages | Python, TypeScript, JavaScript, PHP, SQL, a little Elixir and Dart |
+| Bahasa | Python, TypeScript, JavaScript, PHP, SQL, Rust, sedikit Elixir dan Dart |
 | Backend | Django, Django REST Framework, Celery, Channels, Laravel, Express |
 | Frontend | React, Angular, Vue, Vite |
 | Data | PostgreSQL, Redis, pandas, Keras, TensorFlow, OpenCV |
-| Industrial | Modbus TCP/IP, pyModbusTCP |
-| Delivery | Docker, Docker Compose, GitHub Actions, pytest, ruff |
+| Industri | Modbus TCP/IP, pyModbusTCP |
+| Deploy | Docker, Docker Compose, GitHub Actions, pytest, ruff |
 
-## Stats
+## Statistik
 
-Older work lives on [@yogspuuu](https://github.com/yogspuuu).
+Karya yang lebih lama ada di [@yogspuuu](https://github.com/yogspuuu).
 
 ![GitHub stats of yogspuuu](https://github-readme-stats.vercel.app/api?username=yogspuuu&show_icons=true&hide_border=true)
 ![Top languages of yogspuuu](https://github-readme-stats.vercel.app/api/top-langs/?username=yogspuuu&layout=compact&hide_border=true)
