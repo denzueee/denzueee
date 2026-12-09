@@ -126,14 +126,14 @@ STYLE = (
 
 def stats_card(user: str, data: dict) -> str:
     rows = [
-        (data["all"], f"contributions since {data['since']}"),
-        (data["restrictedContributionsCount"], "of them in private repositories"),
-        (data["totalCommitContributions"], "commits"),
-        (data["totalPullRequestContributions"], "pull requests"),
-        (data["totalPullRequestReviewContributions"], "code reviews"),
-        (data["totalIssueContributions"], "issues"),
-        (data["contributed"], "repositories contributed to"),
-        (data["stars"], "stars earned"),
+        (data["all"], f"Contributions since {data['since']}"),
+        (data["restrictedContributionsCount"], "Of them in private repositories"),
+        (data["totalCommitContributions"], "Commits"),
+        (data["totalPullRequestContributions"], "Pull requests"),
+        (data["totalPullRequestReviewContributions"], "Code reviews"),
+        (data["totalIssueContributions"], "Issues"),
+        (data["contributed"], "Repositories contributed to"),
+        (data["stars"], "Stars earned"),
     ]
     body = "".join(
         f'<text x="24" y="{66 + i * 30}" class="v">{value}</text>'
@@ -143,7 +143,7 @@ def stats_card(user: str, data: dict) -> str:
     return (
         f'<svg xmlns="http://www.w3.org/2000/svg" width="420" height="{66 + len(rows) * 30}" viewBox="0 0 420 {66 + len(rows) * 30}" role="img" '
         f'aria-label="GitHub activity of {user}">{STYLE}<rect class="card" x=".5" y=".5" width="419" height="{65 + len(rows) * 30}" rx="10"/>'
-        f'<text x="24" y="32" class="t">{escape(user)} on GitHub, {date.today():%B %Y}</text>{body}</svg>'
+        f'<text x="24" y="32" class="t">GitHub Activity of {escape(user)}, {date.today():%B %Y}</text>{body}</svg>'
     )
 
 
@@ -161,7 +161,7 @@ def languages_card(ranked: list[tuple[str, float]]) -> str:
     return (
         f'<svg xmlns="http://www.w3.org/2000/svg" width="420" height="306" viewBox="0 0 420 306" role="img" '
         f'aria-label="Top languages">{STYLE}<rect class="card" x=".5" y=".5" width="419" height="305" rx="10"/>'
-        f'<text x="24" y="32" class="t">Top languages</text><clipPath id="c"><rect x="24" y="48" width="372" height="10" rx="5"/></clipPath>'
+        f'<text x="24" y="32" class="t">Top Languages</text><clipPath id="c"><rect x="24" y="48" width="372" height="10" rx="5"/></clipPath>'
         f'<g clip-path="url(#c)">{"".join(bars)}</g>{"".join(labels)}</svg>'
     )
 
