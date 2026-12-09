@@ -33,5 +33,9 @@ having a moment.
 
 ## Stats
 
-![GitHub stats of denzueee](https://github-readme-stats.vercel.app/api?username=denzueee&show_icons=true&hide_border=true)
-![Top languages of denzueee](https://github-readme-stats.vercel.app/api/top-langs/?username=denzueee&layout=compact&hide_border=true)
+![GitHub activity of denzueee](assets/stats.svg)
+![Top languages](assets/languages.svg)
+
+The cards are built by [`tools/stats.py`](tools/stats.py) from the GitHub API, so no third-party stats
+service is involved. The language shares count every repository I committed to, private ones too,
+with each repository weighing the same.
