@@ -31,7 +31,5 @@ having a moment.
 
 ## Stats
 
-Older work lives on [@yogspuuu](https://github.com/yogspuuu).
-
-![GitHub stats of yogspuuu](https://github-readme-stats.vercel.app/api?username=yogspuuu&show_icons=true&hide_border=true)
-![Top languages of yogspuuu](https://github-readme-stats.vercel.app/api/top-langs/?username=yogspuuu&layout=compact&hide_border=true)
+![GitHub stats of denzueee](https://github-readme-stats.vercel.app/api?username=denzueee&show_icons=true&hide_border=true)
+![Top languages of denzueee](https://github-readme-stats.vercel.app/api/top-langs/?username=denzueee&layout=compact&hide_border=true)
