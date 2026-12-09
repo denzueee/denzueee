@@ -22,19 +22,6 @@ down servers that are having a moment.
 - **[modbus-middleware-holding-register](https://github.com/denzueee/modbus-middleware-holding-register)**,
   Modbus holding registers behind two HTTP endpoints.
 
-## Tech stack
-
-| Area | What I use |
-| --- | --- |
-| Languages | Python, JavaScript, TypeScript, Rust, PHP, SQL, a little Elixir and Dart |
-| Frameworks | Django, Django REST Framework, Flask, Celery, Channels, Express, Angular, Vue.js, React, Vite, Laravel, CodeIgniter, jQuery |
-| Data and research | pandas, Keras, TensorFlow, OpenCV, statistical replays, backtests |
-| Databases and tools | PostgreSQL, MySQL, MariaDB, Redis, Firebase, Docker, Docker Compose, Git, pytest, ruff |
-| Cloud and delivery | GitHub Actions, CI/CD, Terraform, Cloudflare, Nginx |
-| Servers | RHEL, Ubuntu, CentOS, Windows Server, Nginx, Apache |
-| Specialties | REST APIs, WebSockets, middleware integration, Modbus TCP/IP, RBAC, Vtiger CRM customization |
-| Security and method | ASVS compliance, SAST and DAST remediation, penetration test fixes |
-
 ## Stats
 
 <table>
