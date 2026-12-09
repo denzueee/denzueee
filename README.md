@@ -8,8 +8,8 @@ down servers that are having a moment.
 
 ## What I am up to
 
-- **TESSERACT**, a desk for US macro releases: guess the number, lock it before the data drops,
-  then grade the guess. <https://tesseract.centarisone.com>
+- **TESSERACT**, an estimator for US macro releases: it builds the estimate from public data,
+  locks it before the data drops, then grades the estimate. <https://tesseract.centarisone.com>
 - **Ultima**, Lintasarta's customer self-service portal: ticketing, SLA reports, billing, roles, the
   Bandwidth on Demand app, and fixing SAST, DAST and pentest findings to stay ASVS compliant.
   <https://ultima.lintasarta.co.id>
