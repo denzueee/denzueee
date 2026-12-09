@@ -2,12 +2,17 @@
 
     python tools/stats.py
 
-Needs `gh auth login` as the account whose profile this is. It reads the contribution counts of the
-last year and the languages of every repository the account committed to, then writes two static
-SVG cards, so the profile does not depend on a third-party stats service.
+It reads the contribution counts of the last year and the languages of every repository the account
+committed to, then writes two static SVG cards, so the profile does not depend on a third-party
+stats service. The GitHub Action in .github/workflows/stats.yml runs it every day.
+
+Locally it needs `gh auth login` as the account whose profile this is. In the Action it reads
+STATS_USER, and GH_TOKEN: the repository's own token sees public repositories only, so a token
+with read access to the private ones (the STATS_TOKEN secret) adds them to the numbers.
 """
 
 import json
+import os
 import subprocess
 from collections import Counter, defaultdict
 from datetime import date
@@ -24,24 +29,28 @@ def gh(*args: str) -> str:
 
 
 def login() -> str:
-    return gh("api", "user", "--jq", ".login").strip()
+    return os.environ.get("STATS_USER") or gh("api", "user", "--jq", ".login").strip()
 
 
-def contributions() -> dict:
+def contributions(user: str) -> dict:
     query = (
-        "{ viewer { contributionsCollection { totalCommitContributions restrictedContributionsCount "
+        "query($user: String!) { user(login: $user) { contributionsCollection { "
+        "totalCommitContributions restrictedContributionsCount "
         "totalPullRequestContributions totalRepositoriesWithContributedCommits "
         "contributionCalendar { totalContributions } } } }"
     )
-    data = json.loads(gh("api", "graphql", "-f", f"query={query}"))
-    return data["data"]["viewer"]["contributionsCollection"]
+    data = json.loads(gh("api", "graphql", "-f", f"query={query}", "-F", f"user={user}"))
+    return data["data"]["user"]["contributionsCollection"]
 
 
 def repositories(user: str) -> list[str]:
     own = [f"{user}/{row['name']}" for row in json.loads(gh("repo", "list", user, "--limit", "100", "--json", "name"))]
-    found = json.loads(
-        gh("search", "commits", f"--author={user}", "--limit", "200", "--json", "repository")
-    )
+    try:
+        found = json.loads(
+            gh("search", "commits", f"--author={user}", "--limit", "200", "--json", "repository")
+        )
+    except subprocess.CalledProcessError:
+        found = []
     return sorted({*own, *(row["repository"]["fullName"] for row in found)})
 
 
@@ -117,7 +126,7 @@ def languages_card(ranked: list[tuple[str, float]]) -> str:
 def main() -> None:
     user = login()
     (ROOT / "assets").mkdir(exist_ok=True)
-    (ROOT / "assets" / "stats.svg").write_text(stats_card(user, contributions()), encoding="utf-8", newline="\n")
+    (ROOT / "assets" / "stats.svg").write_text(stats_card(user, contributions(user)), encoding="utf-8", newline="\n")
     (ROOT / "assets" / "languages.svg").write_text(languages_card(languages(repositories(user))), encoding="utf-8", newline="\n")
     print("wrote assets/stats.svg and assets/languages.svg")
 

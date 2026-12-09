@@ -36,6 +36,6 @@ having a moment.
 ![GitHub activity of denzueee](assets/stats.svg)
 ![Top languages](assets/languages.svg)
 
-The cards are built by [`tools/stats.py`](tools/stats.py) from the GitHub API, so no third-party stats
-service is involved. The language shares count every repository I committed to, private ones too,
-with each repository weighing the same.
+The cards are rebuilt every day by a GitHub Action running [`tools/stats.py`](tools/stats.py), straight
+from the GitHub API, so no third-party stats service is involved. The language shares count every
+repository I committed to, with each repository weighing the same.
