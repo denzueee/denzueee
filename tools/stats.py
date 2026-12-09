@@ -155,12 +155,12 @@ def languages_card(ranked: list[tuple[str, float]]) -> str:
         x += width
         col, row = i % 2, i // 2
         labels.append(
-            f'<circle cx="{32 + col * 190}" cy="{90 + row * 28}" r="5" class="s{i % len(SHADES)}"/>'
-            f'<text x="{44 + col * 190}" y="{95 + row * 28}" class="k">{escape(name)} {share / sum(v for _, v in ranked):.0%}</text>'
+            f'<circle cx="{32 + col * 190}" cy="{100 + row * 40}" r="5" class="s{i % len(SHADES)}"/>'
+            f'<text x="{44 + col * 190}" y="{105 + row * 40}" class="k">{escape(name)} {share / sum(v for _, v in ranked):.0%}</text>'
         )
     return (
-        f'<svg xmlns="http://www.w3.org/2000/svg" width="420" height="220" viewBox="0 0 420 220" role="img" '
-        f'aria-label="Top languages">{STYLE}<rect class="card" x=".5" y=".5" width="419" height="219" rx="10"/>'
+        f'<svg xmlns="http://www.w3.org/2000/svg" width="420" height="306" viewBox="0 0 420 306" role="img" '
+        f'aria-label="Top languages">{STYLE}<rect class="card" x=".5" y=".5" width="419" height="305" rx="10"/>'
         f'<text x="24" y="32" class="t">Top languages</text><clipPath id="c"><rect x="24" y="48" width="372" height="10" rx="5"/></clipPath>'
         f'<g clip-path="url(#c)">{"".join(bars)}</g>{"".join(labels)}</svg>'
     )
