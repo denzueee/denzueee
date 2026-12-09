@@ -1,7 +1,7 @@
 # Hi, I'm Yoga Putra Pratama
 
-Software Developer from Malang, Indonesia. I write code, fix bugs, and calm down servers that are
-having a moment.
+Software Developer from Malang, Indonesia, with 6+ years of full-stack experience. I write code, fix
+bugs, and calm down servers that are having a moment.
 
 **Portfolio:** <https://denzueee.github.io>
 
@@ -9,10 +9,11 @@ having a moment.
 
 - **TESSERACT**, a desk for US macro releases: guess the number, lock it before the data drops,
   then grade the guess. <https://tesseract.centarisone.com>
-- **Ultima**, Lintasarta's customer portal: the Bandwidth on Demand service, the Angular web app,
-  and the security testing. <https://ultima.lintasarta.co.id>
-- **Building automation over Modbus TCP/IP**, an R&D project that lets a tenant CRM talk to an
-  office building's automation system, built with Django.
+- **Ultima**, Lintasarta's customer self-service portal: ticketing, SLA reports, billing, roles, the
+  Bandwidth on Demand app, and fixing SAST, DAST and pentest findings to stay ASVS compliant.
+  <https://ultima.lintasarta.co.id>
+- **Building automation over Modbus TCP/IP**, an R&D project and middleware that let a tenant CRM
+  talk to an office building's automation system, built with Django.
 - **Spellcaster Engine**, audio plugins and their web, API and launcher. Live at
   <https://spellcasterdsp.com>. I worked on the API, web and launcher plumbing (private repos).
 - **Infra and contributions at VOC and Centarisone** (private repos): Terraform, Cloudflare,
@@ -25,9 +26,11 @@ having a moment.
 | Area | What I use |
 | --- | --- |
 | Languages | Python, TypeScript, JavaScript, PHP, SQL, Rust, a little Elixir and Dart |
-| Backend | Django, Django REST Framework, Celery, Channels, Laravel, Express |
-| Frontend | React, Angular, Vue, Vite |
-| Data | PostgreSQL, Redis, pandas, Keras, TensorFlow, OpenCV |
+| Backend | Django, Django REST Framework, Flask, Celery, Channels, Laravel, CodeIgniter, Express |
+| Frontend | React, Angular, Vue.js, jQuery, Vite |
+| Data | PostgreSQL, MySQL, MariaDB, Redis, Firebase, pandas, Keras, TensorFlow, OpenCV |
+| Servers | RHEL, Ubuntu, CentOS, Windows Server, Nginx, Apache |
+| Security | ASVS, SAST and DAST remediation, penetration test fixes |
 | Industrial | Modbus TCP/IP, pyModbusTCP |
 | Delivery | Docker, Docker Compose, GitHub Actions, Terraform, Cloudflare, pytest, ruff |
 
