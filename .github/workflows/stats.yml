@@ -18,15 +18,23 @@ concurrency:
 jobs:
   stats:
     runs-on: ubuntu-latest
+    env:
+      HAS_STATS_TOKEN: ${{ secrets.STATS_TOKEN != '' }}
     steps:
+      - name: Say why nothing is built
+        if: env.HAS_STATS_TOKEN != 'true'
+        run: |
+          echo "::notice::Add a STATS_TOKEN secret (a token that can read the private repositories) to rebuild the cards. Without it the cards would only count public work, so they are left as they are."
       - uses: actions/checkout@v4
+        if: env.HAS_STATS_TOKEN == 'true'
       - name: Build the cards
+        if: env.HAS_STATS_TOKEN == 'true'
         env:
-          # The STATS_TOKEN secret, when set, can read the private repositories too.
-          GH_TOKEN: ${{ secrets.STATS_TOKEN || github.token }}
+          GH_TOKEN: ${{ secrets.STATS_TOKEN }}
           STATS_USER: ${{ github.repository_owner }}
         run: python tools/stats.py
       - name: Commit the cards when they changed
+        if: env.HAS_STATS_TOKEN == 'true'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
