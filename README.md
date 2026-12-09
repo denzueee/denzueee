@@ -25,14 +25,12 @@ bugs, and calm down servers that are having a moment.
 
 | Area | What I use |
 | --- | --- |
-| Languages | Python, TypeScript, JavaScript, PHP, SQL, Rust, a little Elixir and Dart |
-| Backend | Django, Django REST Framework, Flask, Celery, Channels, Laravel, CodeIgniter, Express |
-| Frontend | React, Angular, Vue.js, jQuery, Vite |
-| Data | PostgreSQL, MySQL, MariaDB, Redis, Firebase, pandas, Keras, TensorFlow, OpenCV |
+| Languages | Python, JavaScript, TypeScript, PHP, SQL |
+| Frameworks | Django, Django REST Framework, Flask, Angular, Vue.js, React, Laravel, CodeIgniter, jQuery |
+| Databases and tools | PostgreSQL, MySQL, MariaDB, Docker, Git, Firebase |
 | Servers | RHEL, Ubuntu, CentOS, Windows Server, Nginx, Apache |
-| Security | ASVS, SAST and DAST remediation, penetration test fixes |
-| Industrial | Modbus TCP/IP, pyModbusTCP |
-| Delivery | Docker, Docker Compose, GitHub Actions, Terraform, Cloudflare, pytest, ruff |
+| Specialties | REST APIs, WebSockets, middleware integration, Modbus TCP/IP, RBAC, CI/CD, Vtiger CRM customization |
+| Security and method | ASVS compliance, SAST and DAST remediation, penetration test fixes |
 
 ## Stats
 
