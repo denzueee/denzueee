@@ -13,6 +13,8 @@ having a moment.
   and the security testing. <https://ultima.lintasarta.co.id>
 - **Building automation over Modbus TCP/IP**, an R&D project that lets a tenant CRM talk to an
   office building's automation system, built with Django.
+- **Spellcaster Engine**, audio plugins and their web, API and launcher. Live at
+  <https://spellcasterdsp.com>. I worked on the API, web and launcher plumbing (private repos).
 - **Infra and contributions at VOC and Centarisone** (private repos): Terraform, Cloudflare,
   CI/CD, SSO, a design system and docs. The details are in the portfolio.
 - **[modbus-middleware-holding-register](https://github.com/denzueee/modbus-middleware-holding-register)**,
