@@ -27,7 +27,7 @@ yang lagi ngambek.
 | Frontend | React, Angular, Vue, Vite |
 | Data | PostgreSQL, Redis, pandas, Keras, TensorFlow, OpenCV |
 | Industri | Modbus TCP/IP, pyModbusTCP |
-| Deploy | Docker, Docker Compose, GitHub Actions, pytest, ruff |
+| Deploy | Docker, Docker Compose, GitHub Actions, Terraform, Cloudflare, pytest, ruff |
 
 ## Statistik
 
